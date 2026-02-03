@@ -1,0 +1,125 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.app{
+    min-height: 100vh;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-rows: 50px 1fr 30px;
+}
+
+/* Header */
+.app .header{
+    background: linear-gradient(90deg, purple, blue);
+    color: white;
+    line-height: 50px;
+    font-size: 12pt;
+    font-weight: bold;
+    padding-left: 10px;
+}
+
+/* Footer */
+.app .footer{
+    background: linear-gradient(90deg, purple, blue);
+    color: white;
+    line-height: 30px;
+    font-size: 8pt;
+    padding-left: 10px;
+}
+
+/* Scrollable Section */
+.app .section{
+    overflow: auto;
+}
+
+/* Table */
+.app .section table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.app .section table thead{
+    background: dodgerblue;
+    color: white;
+}
+
+.app .section table thead tr,
+.app .section table tbody tr{
+    height: 35px;
+}
+
+.app .section table tbody tr:nth-child(even){
+    background: whitesmoke;
+}
+
+.app .section table th,
+.app .section table td{
+    border: 1px solid #ddd;
+    padding: 0 5px;
+}
+
+.app .section table tbody tr td img{
+    height: 20px;
+    cursor: pointer;
+}
+
+/* Overlay */
+.app .overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Popup */
+.app .overlay .popup{
+    width: 600px;
+    height: 400px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-rows: 30px 1fr 15px;
+}
+
+/* Popup Header */
+.app .overlay .popup .popupHeader{
+    background: dodgerblue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 10px;
+}
+
+/* Popup Section */
+.app .overlay .popup .popupSection{
+    padding: 10px;
+    overflow: auto;
+}
+
+/* Popup Footer */
+.app .overlay .popup .popupFooter{
+    background: dodgerblue;
+}
+
+/* Close Button */
+.app .overlay .popup .popupHeader button{
+    border: none;
+    color: white;
+    background: none;
+    cursor: pointer;
+}
+
+/* Popup Content */
+.app .overlay .popup p{
+    display: grid;
+    grid-template-columns: 150px 1fr;
+}
